@@ -354,7 +354,7 @@ Content-Type: application/json</pre>
 
             <section id="base-url">
                 <h3>3. Base URL</h3>
-                <pre class="code">https://depo-takip.u02.dehasofteticaret.com/api/v1</pre>
+                <pre class="code">https://cari.akinapps.com/api/v1</pre>
                 <p>Tüm endpoint adresleri bu URL'nin sonuna eklenir. Örneğin ürün listesi: <span class="inline-code">GET /products</span>.</p>
             </section>
 

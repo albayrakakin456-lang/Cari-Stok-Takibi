@@ -4,8 +4,8 @@ Cari hesapları, ürünleri, stok hareketlerini, alış-satış faturalarını v
 
 ## Canlı Bağlantılar
 
-- [Uygulamayı aç](https://depo-takip.u02.dehasofteticaret.com/login)
-- [API ve webhook entegrasyon dokümanı](https://depo-takip.u02.dehasofteticaret.com/integration/docs)
+- [Uygulamayı aç](https://cari.akinapps.com/login)
+- [API ve webhook entegrasyon dokümanı](https://cari.akinapps.com/integration/docs)
 
 ## Başlıca Özellikler
 
@@ -56,7 +56,7 @@ Ayrıntılı teknik mimari ve hesaplama örnekleri için [İndirim motoru doküm
 API temel adresi:
 
 ```text
-https://depo-takip.u02.dehasofteticaret.com/api/v1
+https://cari.akinapps.com/api/v1
 ```
 
 - Kimlik doğrulama Laravel Sanctum Bearer token ile yapılır.
